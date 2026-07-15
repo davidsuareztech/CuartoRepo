@@ -34,3 +34,18 @@ def get_starwars_warriors():
 def get_warriors_got():
     rows = ["Jon Snow", "Daenerys Targaryen", "Arya Stark", "Tyrion Lannister", "Cersei Lannister", "Jaime Lannister", "Bran Stark", "Sansa Stark"]
     return rows
+
+
+@app.get("/Tools")
+def get_warriors_got():
+    rows = [
+    "",
+    "Git",
+    "GitHub",
+    "Docker",
+    "Postman",
+    "Visual Studio Code",
+    "IntelliJ IDEA",
+    "Linux"
+    ]
+    return rows
